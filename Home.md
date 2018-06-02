@@ -1,7 +1,3 @@
 # Screenshots
-## Main screen - vertical
-![](https://github.com/jozseflehocz/NewsApp/blob/master/Screenshot_1527326619.png)
-## Main screen - horizontal
-![](https://github.com/jozseflehocz/NewsApp/blob/master/Screenshot_1527326627.png)
-## Main screen - No internet connection
-![](https://github.com/jozseflehocz/NewsApp/blob/master/Screenshot_1527109910.png)
+## Settings screen
+![](https://github.com/jozseflehocz/NewsApp/blob/master/Screenshot_1527965636.png)
